@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .places-text {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.places-text small {
+  font-family: Roboto;
+  color: rgb(62, 61, 61);
+  font-size: 15px;
+  font-weight: bolder;
+}
+
+.places-text h2 {
+  font-family: Barlow Condensed;
+  font-size: 55px;
+  color: #191d34;
+  letter-spacing: 1px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-gap: 30px;
+  align-items: center;
+  justify-items: center;
+  text-align: center;
+}
+
+.card {
+  border: 1px solid lightgray;
+  box-shadow: 2px 2px 6px 0 rgba(0, 0, 0, 0.3);
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  width: 80%;
+  height: auto;
+}
+
+.card img {
+  max-width: 100%;
+  height: 300px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cards .text {
+  padding: 20px;
+  font-family: Barlow Condensed;
+  line-height: 50px;
+}
+
+.cards .card-box {
+  display: flex;
+  flex-flow: row;
+  background-color: #fde02f;
+  font-size: 18px;
+  font-family: Roboto;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.cards .time {
+  flex: 1;
+}
+
+.cards .location {
+  flex: 2;
+}
+
+.cards .cost {
+  color: #4cafad;
+  font-size: 20px;
+}
+
+/*------------Zoom in Photos--------------*/
+.zoom-img {
+  float: left;
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+
+.zoom-img .img-card {
+  position: absolute;
+  overflow: hidden;
+}
+
+.img-card img {
+  -webkit-transition: 0.8s ease;
+  transition: 0.8s ease;
+}
+
+.card:hover .zoom-img img {
+  -webkit-transform: scale(1.1);
+  transform: scale(1.1);
+}
+
+    </style>
+</head>
+<body>
+    <section class="places">
+        <div class="places-text">
+            <h1>OUR SERVICES</h1>
+            
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <div class="zoom-img">
+                    <div class="img-card">
+                        <a href="index.html"><img
+                           src="health.jpeg"></a>
+                    </div>
+                </div>
+
+                <div class="text">
+                    <!-- <span class="rating">⭐⭐⭐⭐⭐</span> -->
+                    <h2>HEALTHCARE</h2>
+                    <p class="cost">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Saepe, similique!</p>
+                    <!-- <div class="card-box">
+                        <p class="time">🕓 3 Days</p>
+                        <p class="location">✈ Ladakh, Srinagar</p>
+                    </div> -->
+                </div>
+
+            </div>
+            <div class="card">
+                <div class="zoom-img">
+                    <div class="img-card">
+                      <a href="skill.html"> <img src="skill.jpeg"></a>
+                    </div>
+                </div>
+
+                <div class="text">
+                    <!-- <span class="rating">⭐⭐⭐⭐⭐</span> -->
+                    <h2>SKILL DEVELOPMENT</h2>
+                    <p class="cost">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, optio!</p>
+                    <!-- <div class="card-box">
+                        <p class="time">🕓 3 Days</p>
+                       <p class="location">✈ Mysuru,Karnataka</p>
+                    </div> -->
+                </div>
+
+            </div>
+            <div class="card">
+                <div class="zoom-img">
+                    <div class="img-card">
+                        <img src="legal.jpeg">
+                    </div>
+                </div>
+
+                <div class="text">
+                    <!-- <span class="rating">⭐⭐⭐⭐⭐</span> -->
+                    <h2>LEGAL ADVOCACY</h2>
+                    <p class="cost">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam, quaerat.</p>
+                    <!-- <div class="card-box">
+                        <p class="time">🕓 3 Days</p>
+                        <p class="location">✈ Western Ghats, Karnataka</p>
+                    </div> -->
+                </div>
+
+            </div>
+            <div class="card">
+                <div class="zoom-img">
+                    <div class="img-card">
+                        <a href="location.html"><img
+                            src="global.jpeg"></a>
+                    </div>
+                </div>
+
+                <div class="text">
+                    <!-- <span class="rating">⭐⭐⭐⭐⭐</span> -->
+                    <h2>GLOBAL NETWORKING</h2>
+                    <p class="cost">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magni, eum!</p>
+                    <!-- <div class="card-box">
+                        <p class="time">🕓 3 Days</p>
+                        <p class="location">✈ Chennai, Tamil Nadu</p>
+                    </div> -->
+                </div>
+
+            </div>
+            <div class="card">
+                <div class="zoom-img">
+                    <div class="img-card">
+                       <a href="jopapplication.html"> <img src="job.jpeg"></a>
+                    </div>
+                </div>
+
+                <div class="text">
+                    <!-- <span class="rating">⭐⭐⭐⭐⭐</span> -->
+                    <h2>JOB APPLICATION</h2>
+                    <p class="cost">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio, quisquam.</p>
+                    <!-- <div class="card-box">
+                        <p class="time">🕓 3 Days</p>
+                        <p class="location">✈ Sunderban National Park,West Bengal</p>
+                    </div> -->
+                </div>
+
+            </div>
+            <div class="card">
+                <div class="zoom-img">
+                    <div class="img-card">
+                        <a href="product.html"><img
+                            src="medicare.jpeg"></a>
+                    </div>
+                </div>
+
+                <div class="text">
+                    <!-- <span class="rating">⭐⭐⭐⭐⭐</span> -->
+                    <h2>MEDICARE</h2>
+                    <p class="cost">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Blanditiis, totam!</p>
+                    <!-- <div class="card-box">
+                        <p class="time">🕓 3 Days</p>
+                        <p class="location">✈ Elephanta caves, Maharastra</p>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

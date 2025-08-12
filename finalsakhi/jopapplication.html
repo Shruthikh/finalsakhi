@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+            .services {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.service-item {
+  flex: 1;
+  padding: 50px 10px;
+  border: lightcyan solid 1px;
+  text-align: center;
+  margin: 180px 50px;
+  transition: all 1s;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+  background-color:plum;
+}
+
+.service-item:hover {
+  box-shadow: 3px 3px 20px lightsteelblue;
+}
+
+.service-item h2 {
+  font-family: Barlow Condensed;
+  font-size: 18px;
+  width: 120px;
+  color: #001f38;
+  flex: 1;
+}
+
+.service-item img {
+  width: 200px;
+  height: auto;
+  flex: 1;
+}
+    </style>
+</head>
+<body>
+    <center><h1>JOB OFFERS</h1></center>
+    <section class="services">
+        <div class="service-item">
+            <a href="jobapp.html"><img src="teaching.jpeg"></a>
+            
+            <h2>teaching</h2>
+        </div>
+        <div class="service-item">
+            <a href="jobapp.html"><img src="banking'.jpeg"></a>
+            <h2>banking</h2>
+        </div>
+        
+        <div class="service-item">
+            <a href="jobapp.html"><img src="media.jpeg"></a>
+            <h2>media</h2>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get User Location</title>
+</head>
+<body>
+
+  <h1>Get User Location</h1>
+
+  <button onclick="getUserLocation()">Get My Location</button>
+
+  <p id="location"></p>
+
+  <script>
+    function getUserLocation() {
+      if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(showPosition, showError);
+      } else {
+        alert("Geolocation is not supported by this browser.");
+      }
+    }
+
+    function showPosition(position) {
+      const latitude = position.coords.latitude;
+      const longitude = position.coords.longitude;
+
+      // Display the user's location on the page
+      document.getElementById('location').innerHTML = `Latitude: ${latitude}<br>Longitude: ${longitude}`;
+    }
+
+    function showError(error) {
+      switch(error.code) {
+        case error.PERMISSION_DENIED:
+          alert("User denied the request for Geolocation.");
+          break;
+        case error.POSITION_UNAVAILABLE:
+          alert("Location information is unavailable.");
+          break;
+        case error.TIMEOUT:
+          alert("The request to get user location timed out.");
+          break;
+        case error.UNKNOWN_ERROR:
+          alert("An unknown error occurred.");
+          break;
+      }
+    }
+
+    function convertCoordinates() {
+    const latitude = document.getElementById('latitude').value;
+    const longitude = document.getElementById('longitude').value;
+  
+    if (!latitude || !longitude) {
+      alert('Please enter both latitude and longitude.');
+      return;
+    }
+  
+    // Use the Google Maps Geocoding API to convert coordinates to a place
+    const apiKey = 'YOUR_GOOGLE_MAPS_API_KEY'; // Replace with your own API key
+    const apiUrl = `https://maps.googleapis.com/maps/api/geocode/json?latlng=${latitude},${longitude}&key=${apiKey}`;
+  
+    fetch(apiUrl)
+      .then(response => response.json())
+      .then(data => {
+        if (data.status === 'OK') {
+          const place = data.results[0].formatted_address;
+          document.getElementById('result').innerText = `Location: ${place}`;
+        } else {
+          alert('Unable to retrieve location information. Please check your coordinates.');
+        }
+      })
+      .catch(error => {
+        console.error('Error:', error);
+        alert('An error occurred while fetching location information.');
+      });
+  }
+  
+  </script>
+</body>
+</html>
